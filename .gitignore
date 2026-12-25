@@ -1,0 +1,25 @@
+# Betriebssystem und Editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# lokale Einstellungen von KI-Werkzeugen
+.claude/
+.codex/
+
+# Laufzeit und Pakete
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Geheimnisse
+.env
+.env.*
+!.env.example
+*.key
+!*.key.example
+*private*.pem
